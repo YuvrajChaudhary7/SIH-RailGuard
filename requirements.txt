@@ -1,0 +1,7 @@
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.30,<1.0
+python-multipart>=0.0.9,<1.0
+Pillow>=10.4,<14.0
+
+# Optional model runtime (large install; only needed when model.pt is provided):
+# ultralytics>=8.2
